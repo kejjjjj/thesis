@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkmy_website=self.webpackChunkmy_website||[]).push([["93220"],{1912(s){s.exports=JSON.parse('{"blogBasePath":"/thesis/blog","blogTitle":"Blog","authorsListPath":"/thesis/blog/authors"}')}}]);
